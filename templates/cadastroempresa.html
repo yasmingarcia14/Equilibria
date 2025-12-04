@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastro de Empresas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilocadastroemp.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+       <img src="{{ url_for('static', filename='img/logoempresa.webp') }}" alt="Logo Equilibria">
+    </div>
+
+    <form action="/cadastro_empresa/cadastrar" method="post" class="form">
+        <p class="title">Cadastro de Empresa</p>
+
+     <div class="flex">
+         <label>
+             <input class="input" type="text" id="nome_empresa" name="nome_empresa" required>
+             <span>Nome da Empresa</span>
+         </label>
+
+         <label>
+             <input class="input" type="text" id="cnpj" name="cnpj" required>
+             <span>CNPJ</span>
+        </label>
+     </div>
+
+     <div class="flex">
+         <label>
+             <input class="input" type="text" id="razao_social" name="razao_social" required>
+             <span>Razão Social</span>
+         </label>
+
+         <label>
+             <input class="input" type="text" id="nome_fantasia" name="nome_fantasia" required>
+             <span>Nome Fantasia</span>
+         </label>
+     </div>
+
+    <div class="flex">
+        <label>
+            <input class="input" type="text" id="setor" name="setor" required>
+            <span>Ramo de Atividade/Setor</span>
+        </label>
+
+        <label>
+            <input class="input" type="tel" id="telefone_comercial" name="telefone_comercial" required>
+            <span>Telefone Comercial</span>
+        </label>
+    </div>
+
+    <div class="flex">
+        <label>
+            <input class="input" type="text" id="email_corporativo" name="email_corporativo" required>
+            <span>Email Corporativo</span>
+        </label>
+
+        <label>
+            <input class="input" type="text" id="site_empresa" name="site_empresa" required>
+            <span>Site da Empresa</span>
+        </label>
+    </div>
+
+    <div class="flex">
+        <label>
+            <input class="input" type="text" id="rua" name="rua" required>
+            <span>Rua</span>
+        </label>
+
+        <label>
+            <input class="input" type="number" id="numero" name="numero" required>
+            <span>Número</span>
+        </label>
+    </div>
+
+    <div class="flex">
+        <label>
+            <input class="input" type="text" id="bairro" name="bairro" required>
+            <span>Bairro</span>
+        </label>
+
+        <label>
+            <input class="input" type="text" id="cidade" name="cidade" required>
+            <span>Cidade</span>
+        </label>
+    </div>
+
+    <div class="flex">
+        <label>
+            <input class="input" type="text" id="estado" name="estado" required>
+            <span>Estado</span>
+        </label>
+
+        <label>
+            <input class="input" type="text" id="cep" name="cep" required>
+            <span>CEP</span>
+        </label>
+
+    </div>
+
+    <div class="flex-row">
+        <div>
+            <input class="input" type="checkbox" id="lembrar">
+            <label for="lembrar">Aceito os termos e condições</label>
+        </div>
+    </div>
+
+    <button type="submit" class="submit">Cadastrar Empresa</button>
+</form>
+</div>
+</body>
+</html>
+
+

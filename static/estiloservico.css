@@ -1,0 +1,695 @@
+/* =======================
+   configurações gerais
+======================= */
+
+body {
+    font-family: "Berlin Sans FB Demi", sans-serif;
+    padding: 0px;
+    margin: 0px;
+}
+html {
+    scroll-behavior: smooth;
+}
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html, html a {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.004); }
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    font-size: 17px;
+    color: #444;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Arimo', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #444;
+    margin: 0;
+    padding: 0;
+}
+
+h2 { font-size: 60px;}
+h3 { font-size: 54px;}
+h4 { font-size: 32px;}
+h5 { font-size: 21px;}
+h6 { font-size: 18px;}
+
+p {
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+p.subtitle {
+    font-family: 'Arimo', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #777;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+img, embed, object, video {
+    max-width: 100%; }
+
+
+ul, li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #5dae87;
+}
+
+a:hover {
+    text-decoration: none;
+    color: #42966e;
+}
+
+::selection {
+    background: #444;
+    color: #fff;
+}
+
+.clear {
+    clear: both;
+}
+
+.wrapper {
+    max-width: 1190px;
+    margin: 0 auto;
+    position: relative;
+}
+
+
+/*servicos card*/
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 260px;
+    padding: 20px 1px;
+    margin: 10px 0;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgb(60, 195, 127),0 4px 6px -4px rgb(27, 168, 93);
+    border-radius: 10px;
+    background-color: #25995c;
+    background: linear-gradient(45deg, #04051dea 0%, #31cd7a 100%);
+}
+
+
+.conteudo {
+    padding: 20px;
+}
+
+
+.conteudo .descricao {
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: none;
+}
+
+.conteudo .titulo {
+    font-weight: 800;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.64);
+    margin-top: 10px;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.servicos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.tituloser{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 25px;
+    padding-top: 100px;
+    padding-bottom: 30px;
+
+}
+
+.frasefim{
+    display: flex;
+    padding: 30px;
+    justify-content: center;
+}
+
+
+/*botoes*/
+button {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    border: none;
+    outline: none;
+    color: rgb(255 255 255);
+    text-transform: uppercase;
+    font-size: .75rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #8cccb4;;
+    border-radius: 0.5rem;
+    width: 90%;
+    text-shadow: 0px 4px 18px #25995C;
+
+}
+
+.buttons {
+    width: auto;
+    margin: 0 auto;
+    text-align: center;
+}
+a.button-1, a.button-2, a.botao, button,
+.card button, .card a.button-2, .card a.botao {
+    color: #fff;
+    background: #5dae87;
+    border: 2px solid #5dae87;
+    border-radius: 999px;
+    font-family: 'Arimo', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.03em;
+    display: inline-block;
+    width: 220px;
+    margin: 10px;
+    text-align: center;
+    padding: 18px 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.card button:hover,
+.card a.button-2:hover,
+.card a.botao:hover {
+    background: #42966e;
+    border-color: #42966e;
+    color: #fff;
+}
+
+.botaodiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a.botao {
+    color: #fff;
+    background: #5dae87;
+    border: 2px solid #5dae87;
+    border-radius: 999px;
+    margin-top: -2px;
+    margin-left: 10px;
+    font-family: 'Arimo', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.03em;
+    display: inline-block;
+    width: 220px;
+    margin: 10px;
+    text-align: center;
+    padding: 18px 0;
+    font-family: 'Arimo', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+a.botao {
+    border-color: #444;
+    background: none;
+    color: #444;
+}
+
+a.botao:hover {
+    background: #444;
+    color: #fff;
+}
+
+
+
+a.button-1:hover {
+    border-color: #42966e;
+    background: #42966e;
+}
+
+a.button-2 {
+    border-color: #444;
+    background: none;
+    color: #444;
+}
+
+a.button-2:hover {
+    background: #444;
+    color: #fff;
+}
+
+
+/*Header*/
+
+header {
+    background-color: white;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    position: fixed;
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #2e8b57;
+}
+
+/* ---------- MENU (para celular) ---------- */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    height: 3px;
+    width: 25px;
+    background: #333;
+    margin: 4px 0;
+    border-radius: 2px;
+}
+
+
+header#top {
+    background: #fff;
+    height: 160px;
+}
+
+.logo {
+    display: inline-block;
+    float: left;
+    background: url(img/logoempresa.webp) no-repeat center;
+    background-size: contain; /* ou cover */
+    width: 200px; /* aumentar conforme o necessário */
+    height: 150px;
+    margin: 5px 0 0 40px;
+}
+
+
+
+
+header#top nav {
+    display: inline-block;
+    float: right;
+    width: auto;
+    margin-top: 60px;
+    margin-right: 40px;
+}
+
+header#top nav ul li {
+    display: inline-block;
+    float: left;
+}
+
+header#top nav ul li a {
+    display: inline-block;
+    background: none;
+    padding:  10px 15px;
+    color: #777;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+header#top nav ul li a:hover {
+    color: #444;
+}
+
+header#top nav ul li a.nav-cta {
+    color: #5dae87;
+    border: 2px solid #5dae87;
+    border-radius: 999px;
+    margin-top: -2px;
+    margin-left: 10px;
+}
+
+
+/*Banner*/
+
+#banner {
+    height: 840px;
+    background: #f1f6f4 url(img/background.png) no-repeat center;
+    position: relative;
+    padding: 1px 0 0 0;
+}
+
+#banner h2 {
+    margin: 220px auto 0;
+    padding: 0 5%;
+    opacity: 0.9;
+    color: #333;
+    font-size: 108px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+#banner p.subtitle {
+    font-size: 20px;
+    margin: 10px 0 50px 0;
+}
+
+
+/*Footer*/
+
+footer {
+    background: #3b7058;
+    margin-top: 0px;
+    color: #fff;
+    text-align: center;
+    padding: 60px 0;
+}
+
+footer a.logo {
+    display: inline-block;
+    float: left;
+    background: url(img/logoempresa.webp) no-repeat center;
+    background-size: contain;
+    width: 200px;
+    height: 150px;
+    margin: 5px 0 0 40px;
+
+}
+
+footer .footer-left {
+    float: left;
+    text-align: left;
+    margin-top: 5px;
+    margin-left: 100px;
+    padding-top: 60px;
+}
+
+footer .footer-right {
+    float: right;
+    margin-top: 20px;
+    text-align: right;
+    padding-top: 50px;
+}
+
+footer p {
+    font-size: 17px;
+    margin: 5px;
+    text-align: center;
+}
+
+footer p.copyright {
+    font-family: 'Arimo', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+}
+
+footer .footer-links {
+    color: #363636;
+    text-align: center;
+}
+
+footer .footer-links a {
+    color: #363636;
+    margin: 0 20px;
+}
+
+footer .footer-links a:hover {
+    color: #5dae87;
+}
+
+footer .footer-links a:first-of-type {
+    margin: 0 20px 0 0;
+}
+
+footer .footer-right a.social {
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    background: no-repeat center;
+    text-indent: -4999px;
+    overflow: hidden;
+    text-align: left;
+    background-color: #363636;
+    border-radius: 999px;
+    margin-left: 10px;
+}
+
+footer .footer-right a.social:hover {
+    background-color: #5dae87;
+}
+
+footer a.social.facebook {
+    background-image: url(img/social-facebook.png);
+}
+footer a.social.twitter {
+    background-image: url(img/social-twitter.png);
+}
+footer a.social.google {
+    background-image: url(img/social-google.png);
+}
+
+/*menu cell*/
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    height: 3px;
+    width: 25px;
+    background: #333;
+    margin: 4px 0;
+    border-radius: 2px;
+}
+
+/* =======================
+   responsividade
+======================= */
+
+@media only screen and (max-width: 1024px) {
+    header#top {
+        height: auto;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+}
+
+@media only screen and (max-width: 640px) {
+    a.button-1, a.button-2 {
+        font-size: 16px;
+        margin: 5px;
+    }
+}
+
+@media only screen and (max-width: 640px) {
+    a.botao {
+        font-size: 16px;
+        margin: 5px;
+    }
+}
+
+
+/* Tablets (até 1024px) */
+@media (max-width: 1024px) {
+    #banner h2 {
+        font-size: 48px;
+        margin-top: 60px;
+    }
+    header#top {
+        flex-direction: column;
+        text-align: center;
+    }
+    header#top nav ul {
+        flex-direction: column;
+    }
+}
+
+/* Celulares (até 768px) */
+@media (max-width: 768px) {
+    #banner {
+        padding: 60px 15px;
+    }
+    #banner h2 {
+        font-size: 40px;
+    }
+    .card {
+        width: 90%;
+    }
+
+}
+
+/* Celulares pequenos (até 480px) */
+@media (max-width: 480px) {
+    #banner h2 {
+        font-size: 32px;
+    }
+    p.subtitle {
+        font-size: 16px;
+    }
+    header#top {
+        padding: 20px;
+    }
+    .logo {
+        width: 140px;
+        height: 80px;
+    }
+    a.button-1, a.button-2, a.botao {
+        width: 180px;
+        font-size: 16px;
+        padding: 12px 0;
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    #banner h2 {
+        font-size: 400%;
+        margin-top: 100px;
+        padding: 0;
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    #banner h2 {
+        font-size: 64px;
+        margin-top: 64px;
+    }
+    #banner p.subtitle {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    #banner {
+        height: 420px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    #banner {
+        height: 400px;
+    }
+}
+
+@media (max-width: 900px) {
+    .servicos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    /* header */
+    nav ul {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px 0;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+}
+
+@media (max-width: 900px) {
+    /* header */
+    nav ul {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px 0;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+}
+
+@media only screen and (max-width: 960px) {
+    footer {
+        padding: 30px 0;
+    }
+    footer .footer-left, footer .footer-right, footer a.logo {
+        float: none;
+        text-align: center;
+        margin: 0 auto;
+    }
+    footer .footer-left {
+        margin-bottom: 20px;
+    }
+    footer a.logo {
+        margin: 10px auto 40px auto;
+    }
+    footer .footer-links a {
+        margin: 0 5px!important;
+        font-size: 14px;
+    }
+}

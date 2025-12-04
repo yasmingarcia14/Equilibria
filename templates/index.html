@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Equilibria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='estiloindex.css') }}">
+    <link href='https://fonts.googleapis.com/css?family=Arimo:400,700' rel='stylesheet' type='text/css'>
+
+    <script src="http://code.jquery.com/jquery-latest.min.js"></script>
+    <script type="text/javascript" src="js/featherlight.min.js"></script>
+
+</head>
+<body>
+<header id="top">
+    <div class="wrapper">
+        <h1 class="logo"><a href="index.html"></a></h1>
+        <nav>
+            <ul id="navigation">
+                <li><a href="/">Home</a></li>
+                <li><a href="/servicos">Serviços</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="/contato">Contato</a></li>
+                <li><a href="/feedback">Feedback</a></li>
+                <li><a class="nav-cta" href="/cadastro">Cadastrar</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+<section id="banner"><a name="home"></a>
+    <div class="wrapper">
+        <h2>Equilibria</h2>
+        <p class="subtitle">Sustentabilidade que gera valor</p>
+        <div class="buttons">
+            <a href="#sobre" class="button-1">Sobre Nós</a>
+            <a href="/servicos" class="button-2">Serviços</a>
+        </div>
+    </div>
+</section>
+
+
+<div class="tituloser">
+    <h3>Serviços</h3>
+    <p class="subtitle">Saiba como administrar a sustentabilidade</p>
+</div>
+
+<section class="containerservicos">
+    <div class="servicos">
+        <div class="card">
+            <div class="conteudo">
+                <div class="titulo">Checklist de Sustentabilidade Corporativa </div>
+                <div class="descricao">Voltado para empresas que buscam inovar. Lista prática para avaliar consumo de energia, água, resíduos, transporte e fornecedores. Tudo o que sua empresa precisa.</div>
+            </div>
+            <a href="/curso" class="button-1">Ver material</a>
+        </div>
+
+        <div class="card">
+            <div class="conteudo">
+                <div class="titulo">Introdução à Sustentabilidade Corporativa e ESG</div>
+                <div class="descricao">Conceitos e práticas fundamentais da responsabilidade social empresarial e sustentabilidade corporativa.</div>
+            </div>
+             <a href="/curso2" class="button-1">Ver material</a>
+        </div>
+
+        <div class="card">
+            <div class="conteudo">
+                <div class="titulo">Introdução ao ESG Corporativo </div>
+                <div class="descricao">Fundamentos da sustentabilidade corporativa e estratégia ESG. Normas de relato (GRI), riscos e oportunidades, ambiente regulatório.</div>
+            </div>
+            <a href="/curso3" class="button-1">Ver material</a>
+        </div>
+
+    </div>
+    <div class="botaodiv"><a href="/servicos" class="botao">Veja mais</a></div>
+</section>
+
+<section id="sobre">
+    <h3 class="titulosobre">Quem Somos?</h3>
+    <div class="maiorsobre">
+        <div class="textosobre">
+        <p>Na Equilibria, acreditamos que empresas que crescem de forma responsável, não apenas geram valor – elas transformam o futuro.<br><br>
+            Somos uma consultoria especializada em sustentabilidade empresarial, criada com o propósito de ajudar organizações a
+            integrarem práticas sustentáveis em sua estratégia, cultura e operação. Acreditamos no equilíbrio entre resultado econômico,
+            impacto social e responsabilidade ambiental como caminho para negócios mais resilientes, éticos e inovadores.</p>
+        </div>
+        <div class="imagensobre">
+            <img src="../static/img/leaf.png" alt="">
+        </div>
+    </div>
+
+    <div class="maiorsobre2">
+        <div class="imagensobre">
+            <img src="../static/img/pessoas.png" alt="">
+        </div>
+        <div class="textosobre">
+            <p>Unimos conhecimento técnico, visão de mercado e sensibilidade humana para construir soluções sob medida, que ajudam empresas a:<br>
+
+                - Reduzir impactos ambientais;<br>
+                - Melhorar sua governança e cultura organizacional;<br>
+                - Conquistar reconhecimento através de práticas ESG;<br>
+                - Estar em conformidade com legislações e certificações;<br>
+                - Gerar valor real para seus clientes, colaboradores e a sociedade.</p>
+        </div>
+    </div>
+</section>
+
+<div class="logofinal">
+    <img src="../static/img/equilibrialogo.png" alt="">
+</div>
+<p class="textofinal">Sustentabilidade que gera valor</p>
+
+
+<footer>
+    <div class="wrapper">
+        <a class="logo" href="index.html"></a>
+        <div class="footer-left">
+            <p class="copyright">Copyright 2025 &copy; Equilibria</p>
+            <p class="footer-links"><a href="contato.html">Entre em contato</a> I <a href="#">Termos &amp; Condições</a> I<a href="#">Privacidade</a></p>
+        </div>
+        <div class="footer-right">
+            <a href="#" class="social facebook">Facebook</a>
+            <a href="#" class="social twitter">Twitter</a>
+            <a href="#" class="social google">Gmail</a>
+        </div>
+        <div class="clear"></div>
+    </div>
+</footer>
+
+
+
+<script>
+    const menuToggle = document.createElement('div');
+    menuToggle.classList.add('menu-toggle');
+    menuToggle.innerHTML = '<span></span><span></span><span></span>';
+    document.querySelector('header .wrapper').prepend(menuToggle);
+
+    const navUl = document.querySelector('nav ul');
+    menuToggle.addEventListener('click', () => {
+        navUl.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>

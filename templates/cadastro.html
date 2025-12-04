@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Equilibria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilocadastro.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        <img src="{{ url_for('static', filename='img/logoempresa.webp') }}" alt="Logo Equilibria">
+    </div>
+
+    <form action="/cadastro/cadastrar" method="post" class="form">
+        <p class="title">Cadastro</p>
+
+        <div class="flex">
+            <label>
+                <input class="input" type="text" id="nome" name="nome" required>
+                <span>Nome</span>
+            </label>
+
+            <label>
+                <input class="input" type="text" id="sobrenome" name="sobrenome" required>
+                <span>Sobrenome</span>
+            </label>
+        </div>
+
+        <label>
+            <input class="input" type="number" id="cpf" name="cpf" required>
+            <span>CPF</span>
+        </label>
+
+        <label>
+            <input class="input" type="email" id="email" name="email" required>
+            <span>Email</span>
+        </label>
+
+        <div class="flex-row">
+            <div>
+                <input type="checkbox" id="lembrar">
+                <label for="lembrar">Lembrar de mim</label>
+            </div>
+        </div>
+
+        <button type="submit" class="submit">Cadastrar</button>
+
+    </form>
+</div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastros — BancoEquilibria</title>
+
+  <!-- Importa o CSS externo -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='exibircadastros.css') }}">
+</head>
+
+<body>
+  <div class="container">
+    <header class="top">
+      <div class="brand">
+
+        <!-- 🔗 Logo agora é um link para a página inicial -->
+        <a href="/">
+          <h1 class="logo"></h1>
+        </a>
+
+        <p class="frase-cadastro">Lista de pessoas cadastradas no sistema</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="controls">
+        <div class="search">
+          <input id="searchInput" placeholder="Pesquisar por nome, sobrenome, CPF ou email..." />
+        </div>
+
+        <div class="total">
+          Total: <strong id="totalCount">{{ pessoas|length }}</strong>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="pessoasTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nome</th>
+              <th>Sobrenome</th>
+              <th>CPF</th>
+              <th>Email</th>
+              <th class="acao-col">Ações</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {% for p in pessoas %}
+            <tr>
+              <td>{{ p[0] }}</td>
+              <td>{{ p[1] }}</td>
+              <td>{{ p[2] }}</td>
+              <td>{{ p[3] }}</td>
+              <td>{{ p[4] }}</td>
+
+              <td class="acao-col">
+                <div class="actions-cell">
+                  <a class="small-btn edit" href="/cadastro/editar/{{ p[0] }}">️ Editar</a>
+
+                  <form method="post" action="/cadastro/excluir/{{ p[0] }}">
+                    <button type="submit" class="small-btn delete"
+                      onclick="return confirmDelete(event, '{{ p[1] }} {{ p[2] }}');">
+                       Excluir
+                    </button>
+                  </form>
+                </div>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      {% if pessoas|length == 0 %}
+      <div class="empty">Nenhum cadastro encontrado.</div>
+      {% endif %}
+    </div>
+
+    <footer>
+      © BancoEquilibria — Sistema de cadastros
+    </footer>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const table = document.getElementById('pessoasTable');
+    const rows = table.tBodies[0].rows;
+    const totalCount = document.getElementById('totalCount');
+
+    function normalize(t) {
+      return t.toLowerCase();
+    }
+
+    function updateFilter() {
+      const q = normalize(searchInput.value);
+      let visible = 0;
+
+      for (const r of rows) {
+        const hay = normalize(
+          r.cells[1].textContent + " " +
+          r.cells[2].textContent + " " +
+          r.cells[3].textContent + " " +
+          r.cells[4].textContent
+        );
+
+        if (hay.includes(q)) {
+          r.style.display = "";
+          visible++;
+        } else {
+          r.style.display = "none";
+        }
+      }
+      totalCount.textContent = visible;
+    }
+
+    searchInput.addEventListener("input", updateFilter);
+
+    // excluir
+    function confirmDelete(event, nome) {
+      const ok = confirm("Excluir cadastro de: " + nome + " ?");
+      if (!ok) event.preventDefault();
+    }
+  </script>
+
+</body>
+</html>

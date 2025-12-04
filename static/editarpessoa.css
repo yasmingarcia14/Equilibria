@@ -1,0 +1,147 @@
+/* =======================
+   configurações gerais
+======================= */
+
+body {
+    font-family: "Berlin Sans FB Demi", sans-serif;
+    background: #f3f3f3;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px 35px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    padding-right: 30px;
+    gap: 22px;
+}
+
+label {
+    position: relative;
+    display: block;
+}
+
+.input {
+    width: 100%;
+    padding: 14px 12px;
+    border-radius: 10px;
+    border: 2px solid #5dae87;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+.input:focus {
+    border-color: #3c8c67;
+}
+
+label span {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    padding: 0 4px;
+    background: #fff;
+    color: #777;
+    font-size: 16px;
+    transition: 0.2s ease-in-out;
+    pointer-events: none;
+}
+
+.input:focus + span,
+.input:not(:placeholder-shown) + span {
+    top: -10px;
+    font-size: 13px;
+    color: #3c8c67;
+}
+
+.flex {
+    display: flex;
+    gap: 40px;
+}
+
+.submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #5dae87;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 10px;
+}
+
+.botaounico{
+    display: flex;
+    justify-items: center;
+    align-self: center;
+    width: 100%;
+    padding-left: 25px;
+}
+
+.submit:hover {
+    background: #3c8c67;
+}
+
+.botaocad {
+    width: 100%;
+    display: block;
+    padding: 14px;
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 10px;
+    background: #ddd;
+    color: #333;
+    font-size: 17px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.botaocad:hover {
+    background: #c5c5c5;
+}
+
+/* =======================
+   responsividade
+======================= */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 25px;
+    }
+
+    .flex {
+        flex-direction: column;
+    }
+}
+

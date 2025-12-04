@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Equilibria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilocontato.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='normalize.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='featherlight.min.css') }}">
+    <link href="https://fonts.googleapis.com/css?family=Arimo:400,700" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="js/featherlight.min.js"></script>
+</head>
+<body>
+<header id="top">
+    <div class="wrapper">
+        <h1 class="logo">
+            <a href="index.html"></a>
+        </h1>
+        <nav>
+            <ul id="navigation">
+                <li><a href="/">Home</a></li>
+                <li><a href="/servicos">Serviços</a></li>
+                <li><a href="/">Sobre Nós</a></li>
+                <li><a href="/contato">Contato</a></li>
+                <li><a href="/feedback">Feedback</a></li>
+                <li><a class="nav-cta" href="/cadastro">Cadastrar</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="contato">
+    <div class="contato-container">
+
+        <div class="logo-rotacionada">
+            <img src="../static/img/logoempresa.webp" alt="Logo da empresa">
+        </div>
+
+        <div class="info">
+            <h2>CONTATE-NOS</h2>
+
+            <div class="info-item">
+                <img class="icon-img" src="https://cdn-icons-png.flaticon.com/512/15/15407.png" alt="Telefone">
+                <div>
+                    <h3>LIGUE PARA NÓS</h3>
+                    <p>(11) 99487-5878</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <img class="icon-img" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Localização">
+                <div>
+                    <h3>LOCALIZAÇÃO</h3>
+                    <p>Avenida Central, 500 — 10º andar, Sala 1002<br>
+                        Bairro Centro — Salvador — BA<br>
+                        CEP: 00000-600</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon-img">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="#000000" viewBox="0 0 24 24">
+                        <path d="M12 1a11 11 0 1 0 11 11A11.012 11.012 0 0 0 12 1zm0 20a9 9 0 1 1 9-9 9.01 9.01 0 0 1-9 9zm.5-9.59V7a.5.5 0 0 0-1 0v5a.5.5 0 0 0 .29.45l3 1.5a.5.5 0 0 0 .45-.9z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3>HORÁRIO COMERCIAL</h3>
+                    <p>Seg — Sex: 09:00 — 18:00<br>
+                        Sáb: 09:00 — 13:00<br>
+                        Dom: Fechado
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <form class="contato-form" action="/contato/enviar" method="POST">
+
+            <label for="pessoa">NOME</label>
+            <select id="pessoa" name="id_pessoa" required>
+                <option value="">Selecione uma pessoa</option>
+                {% for p in pessoa %}
+                    <option value="{{ p[0] }}">{{ p[1] }}</option>
+                {% endfor %}
+            </select>
+
+            <label for="email">E-MAIL</label>
+            <input type="email" id="email" name="email" placeholder="Insira seu E-mail" required>
+
+            <label for="telefone">TELEFONE</label>
+            <input type="text" id="telefone" name="telefone" placeholder="Insira seu Telefone">
+
+            <label for="empresa">EMPRESA</label>
+            <select id="empresa" name="id_empresa">
+                <option value="">Selecione uma empresa</option>
+                {% for e in empresa %}
+                    <option value="{{ e[0] }}">{{ e[1] }}</option>
+                {% endfor %}
+            </select>
+
+            <label for="assunto">ASSUNTO</label>
+            <textarea id="assunto" name="assunto" rows="3" placeholder="Insira o Assunto"></textarea>
+
+            <button type="submit">ENVIAR</button>
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    <div class="wrapper">
+        <a class="logo" href="index.html"></a>
+        <div class="footer-left">
+            <p class="copyright">Copyright 2025 &copy; Equilibria</p>
+            <p class="footer-links">
+                <a href="/contato">Entre em contato</a> |
+                <a href="#">Termos &amp; Condições</a> |
+                <a href="#">Privacidade</a>
+            </p>
+        </div>
+        <div class="footer-right">
+            <a href="#" class="social facebook">Facebook</a>
+            <a href="#" class="social twitter">Twitter</a>
+            <a href="#" class="social google">Gmail</a>
+        </div>
+        <div class="clear"></div>
+    </div>
+</footer>
+
+<script>
+    const menuToggle = document.createElement('div');
+    menuToggle.classList.add('menu-toggle');
+    menuToggle.innerHTML = '<span></span><span></span><span></span>';
+    document.querySelector('header .wrapper').prepend(menuToggle);
+
+    const navUl = document.querySelector('nav ul');
+    menuToggle.addEventListener('click', () => {
+        navUl.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
+

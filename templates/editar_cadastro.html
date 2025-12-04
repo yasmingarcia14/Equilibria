@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Editar Cadastro — Equilibria</title>
+
+      <link rel="stylesheet" href="{{ url_for('static', filename='editarpessoa.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="{{ url_for('static', filename='img/logoempresa.webp') }}" alt="Logo Equilibria">
+    </div>
+
+    <form action="/cadastro/editar/{{ pessoa[0] }}" method="post" class="form">
+
+        <p class="title">Editar Cadastro</p>
+
+        <div class="flex">
+            <label>
+                <input class="input" type="text" name="nome" required value="{{ pessoa[1] }}" placeholder=" ">
+                <span>Nome</span>
+            </label>
+
+            <label>
+                <input class="input" type="text" name="sobrenome" required value="{{ pessoa[2] }}" placeholder=" ">
+                <span>Sobrenome</span>
+            </label>
+        </div>
+
+        <label>
+            <input class="input" type="number" name="cpf" required value="{{ pessoa[3] }}" placeholder=" ">
+            <span>CPF</span>
+        </label>
+
+        <label>
+            <input class="input" type="email" name="email" required value="{{ pessoa[4] }}" placeholder=" ">
+            <span>Email</span>
+        </label>
+
+        <div class="botaounico"><button type="submit" class="submit">Salvar Alterações</button></div>
+
+        <a href="/cadastro/exibir" class="botaocad">Voltar</a>
+
+    </form>
+
+</div>
+
+</body>
+</html>
